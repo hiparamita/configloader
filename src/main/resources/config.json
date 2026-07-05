@@ -1,0 +1,15 @@
+{
+  "appName": "OrderManagementService",
+  "database": {
+    "host": "db.internal.example.com",
+    "port": 5432,
+    "username": "app_user",
+    "password": "changeit",
+    "name": "orders_db"
+  },
+  "featureFlags": {
+    "enableNewCheckout": true,
+    "enableDarkMode": false,
+    "enableBetaSearch": true
+  }
+}
