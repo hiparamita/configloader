@@ -12,7 +12,7 @@ public class ConfigLoaderTest {
       Assertions.assertEquals("orders_db", config.database().name());
       Assertions.assertEquals("app_user", config.database().username());
       Assertions.assertEquals(true, config.featureFlags().get("enableNewCheckout"));
-      Assertions.assertEquals(false, config.featureFlags().get("enableLegacyCheckout"));
+      Assertions.assertEquals(false, config.featureFlags().get("enableDarkMode"));
 
   }
 
